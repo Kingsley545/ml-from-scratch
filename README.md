@@ -1,8 +1,4 @@
-# mml-from-scratch
+# ml-from-scratch
+The math behind ML, coded in NumPy. One folder per week.
 
-Working through *Mathematics for Machine Learning* (Deisenroth, Faisal, Ong).
-Each chapter: my notes, from scratch numpy implementations tested, and worked exercises.
-
-| Chapter | Notes | Code | Exercises |
-|---|---|---|---|
-| 2 Linear Algebra | - | In progress | - |
+Kingsley Afuzobugwu, Data Scientist
